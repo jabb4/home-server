@@ -13,6 +13,7 @@
   "labels": [
     "dependencies"
   ],
+  "reviewers": ["jabb4"],
   "prConcurrentLimit": 5,
   "prHourlyLimit": 2,
   "pinDigests": false,
